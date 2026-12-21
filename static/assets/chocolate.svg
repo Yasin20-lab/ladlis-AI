@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 150">
+<defs>
+<path id="heart" d="M90 132C-64 57 38 -23 90 30C148 -21 239 60 90 132Z"/>
+<g id="candy">
+<circle r="17" fill="#ffde99" stroke="#bd834e" stroke-width="2" stroke-dasharray="2 1"/>
+<circle r="13" stroke="#8c493c" stroke-width="2"/>
+<path d="M-10 3Q-1 -8 10 -3M-6 8Q2 -1 10 3" stroke="#fff3d4" stroke-width="2.8" fill="none" stroke-linecap="round"/>
+</g></defs>
+<use href="#heart" y="13" stroke="#bc435b" stroke-width="5" fill="#ec6684"/>
+<use href="#heart" fill="#ffbdc7" stroke="#fff3da" stroke-width="7"/>
+<use href="#heart" fill="none" stroke="#eb557b" stroke-width="3"/>
+<use href="#candy" x="50" y="40" fill="#9a5646"/><use href="#candy" x="128" y="40" fill="#e89993"/><use href="#candy" x="89" y="54" fill="#703932"/><use href="#candy" x="56" y="76" fill="#9a5646"/><use href="#candy" x="123" y="76" fill="#e89993"/><use href="#candy" x="89" y="94" fill="#703932"/>
+</svg>

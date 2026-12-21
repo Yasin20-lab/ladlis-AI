@@ -1,0 +1,2220 @@
+{
+  "before": [
+    {
+      "id": "bn0",
+      "language": "bn",
+      "mic": false,
+      "activation": null,
+      "vad": null,
+      "recognition": null,
+      "firstToken": 1307.95,
+      "firstText": 1861.6,
+      "firstSentence": 1861.8,
+      "memory": 1.83,
+      "fullReply": 1981.8,
+      "speechStart": 1994.4,
+      "audioData": 3401.6,
+      "firstAudio": 3458.1,
+      "textToAudio": 1596.5,
+      "early": false,
+      "audioRoute": "gemini-3.8-flash-tts",
+      "status": "started",
+      "requests": 1,
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ms": 1401.98,
+          "first": 1307.95,
+          "status": 200
+        },
+        {
+          "model": "gemini-3.8-flash-tts",
+          "ms": 1360.63,
+          "first": 1054.86,
+          "status": 200
+        }
+      ]
+    },
+    {
+      "id": "hi0",
+      "language": "hi",
+      "mic": false,
+      "activation": null,
+      "vad": null,
+      "recognition": null,
+      "firstToken": 919.88,
+      "firstText": 990.6,
+      "firstSentence": 990.6,
+      "memory": 0.78,
+      "fullReply": 1149.2,
+      "speechStart": 1153.5,
+      "audioData": 1892.3,
+      "firstAudio": 1964.8,
+      "textToAudio": 974.2,
+      "early": false,
+      "audioRoute": "gemini-3.8-flash-tts",
+      "status": "started",
+      "requests": 1,
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ms": 1070.92,
+          "first": 919.88,
+          "status": 200
+        },
+        {
+          "model": "gemini-3.8-flash-tts",
+          "ms": 1195.47,
+          "first": 713.66,
+          "status": 200
+        }
+      ]
+    },
+    {
+      "id": "en0",
+      "language": "en",
+      "mic": false,
+      "activation": null,
+      "vad": null,
+      "recognition": null,
+      "firstToken": 1241.84,
+      "firstText": 1314.1,
+      "firstSentence": 1314.2,
+      "memory": 1.12,
+      "fullReply": 1359.3,
+      "speechStart": 1364.6,
+      "audioData": 2954.4,
+      "firstAudio": 3010,
+      "textToAudio": 1695.9,
+      "early": false,
+      "audioRoute": "gemini-3.8-flash-tts",
+      "status": "started",
+      "requests": 1,
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ms": 1253.79,
+          "first": 1241.84,
+          "status": 200
+        },
+        {
+          "model": "gemini-3.8-flash-tts",
+          "ms": 1959.65,
+          "first": 1546.05,
+          "status": 200
+        }
+      ]
+    },
+    {
+      "id": "bn1",
+      "language": "bn",
+      "mic": false,
+      "activation": null,
+      "vad": null,
+      "recognition": null,
+      "firstToken": 1281.99,
+      "firstText": 1372.6,
+      "firstSentence": 1372.6,
+      "memory": 1,
+      "fullReply": 1443.7,
+      "speechStart": 1457.3,
+      "audioData": 2422.2,
+      "firstAudio": 2536.8,
+      "textToAudio": 1164.2,
+      "early": false,
+      "audioRoute": "gemini-3.8-flash-tts",
+      "status": "started",
+      "requests": 1,
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ms": 1327.67,
+          "first": 1281.99,
+          "status": 200
+        },
+        {
+          "model": "gemini-3.8-flash-tts",
+          "ms": 1426.44,
+          "first": 925.58,
+          "status": 200
+        }
+      ]
+    },
+    {
+      "id": "hi1",
+      "language": "hi",
+      "mic": false,
+      "activation": null,
+      "vad": null,
+      "recognition": null,
+      "firstToken": null,
+      "firstText": null,
+      "firstSentence": null,
+      "memory": null,
+      "fullReply": null,
+      "speechStart": null,
+      "audioData": null,
+      "firstAudio": null,
+      "textToAudio": null,
+      "early": false,
+      "audioRoute": null,
+      "status": "no reply",
+      "requests": 0,
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ms": 2074.63,
+          "first": null,
+          "status": 503
+        }
+      ]
+    },
+    {
+      "id": "en1",
+      "language": "en",
+      "mic": false,
+      "activation": null,
+      "vad": null,
+      "recognition": null,
+      "firstToken": 1707.98,
+      "firstText": 1859,
+      "firstSentence": 1859.1,
+      "memory": 3.03,
+      "fullReply": 2075.8,
+      "speechStart": 2080.8,
+      "audioData": 3496.3,
+      "firstAudio": 3582.3,
+      "textToAudio": 1723.3,
+      "early": false,
+      "audioRoute": "gemini-3.8-flash-lite-tts",
+      "status": "started",
+      "requests": 1,
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ms": 1960.54,
+          "first": 1707.98,
+          "status": 200
+        },
+        {
+          "model": "gemini-3.8-flash-tts",
+          "ms": 289.81,
+          "first": null,
+          "status": 429
+        },
+        {
+          "model": "gemini-3.8-flash-lite-tts",
+          "ms": 1373.83,
+          "first": 935.81,
+          "status": 200
+        }
+      ]
+    },
+    {
+      "id": "bn2",
+      "language": "bn",
+      "mic": false,
+      "activation": null,
+      "vad": null,
+      "recognition": null,
+      "firstToken": 5012.67,
+      "firstText": 5311.1,
+      "firstSentence": 5311.1,
+      "memory": 2.33,
+      "fullReply": 5494.3,
+      "speechStart": 5500.9,
+      "audioData": 6220,
+      "firstAudio": 6378.6,
+      "textToAudio": 1067.5,
+      "early": false,
+      "audioRoute": "gemini-3.8-flash-lite-tts",
+      "status": "started",
+      "requests": 1,
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ms": 5215.21,
+          "first": 5012.67,
+          "status": 200
+        },
+        {
+          "model": "gemini-3.8-flash-lite-tts",
+          "ms": 1144.32,
+          "first": 676.73,
+          "status": 200
+        }
+      ]
+    },
+    {
+      "id": "hi2",
+      "language": "hi",
+      "mic": false,
+      "activation": null,
+      "vad": null,
+      "recognition": null,
+      "firstToken": 994.19,
+      "firstText": 1169.1,
+      "firstSentence": 1169.1,
+      "memory": 1.24,
+      "fullReply": 1376.3,
+      "speechStart": 1385,
+      "audioData": 2111.4,
+      "firstAudio": 2165.2,
+      "textToAudio": 996.1,
+      "early": false,
+      "audioRoute": "gemini-3.8-flash-lite-tts",
+      "status": "started",
+      "requests": 1,
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ms": 1259.78,
+          "first": 994.19,
+          "status": 200
+        },
+        {
+          "model": "gemini-3.8-flash-lite-tts",
+          "ms": 1100.48,
+          "first": 677.05,
+          "status": 200
+        }
+      ]
+    },
+    {
+      "id": "en2",
+      "language": "en",
+      "mic": false,
+      "activation": null,
+      "vad": null,
+      "recognition": null,
+      "firstToken": 1408.75,
+      "firstText": 1483.5,
+      "firstSentence": 1483.5,
+      "memory": 1.8,
+      "fullReply": 1590.9,
+      "speechStart": 1604.1,
+      "audioData": 2406,
+      "firstAudio": 2590.3,
+      "textToAudio": 1106.8,
+      "early": false,
+      "audioRoute": "gemini-3.8-flash-lite-tts",
+      "status": "started",
+      "requests": 1,
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ms": 1489.85,
+          "first": 1408.75,
+          "status": 200
+        },
+        {
+          "model": "gemini-3.8-flash-lite-tts",
+          "ms": 1180.2,
+          "first": 764.04,
+          "status": 200
+        }
+      ]
+    },
+    {
+      "id": "bn3",
+      "language": "bn",
+      "mic": true,
+      "activation": 9.8,
+      "vad": 769.7,
+      "recognition": null,
+      "firstToken": null,
+      "firstText": null,
+      "firstSentence": null,
+      "memory": null,
+      "fullReply": null,
+      "speechStart": null,
+      "audioData": null,
+      "firstAudio": null,
+      "textToAudio": null,
+      "early": false,
+      "audioRoute": null,
+      "status": "no reply",
+      "requests": 0,
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ms": 1761.8,
+          "first": null,
+          "status": 503
+        }
+      ]
+    },
+    {
+      "id": "hi3",
+      "language": "hi",
+      "mic": true,
+      "activation": 2,
+      "vad": 767.4,
+      "recognition": 2730.0,
+      "firstToken": 1824.73,
+      "firstText": null,
+      "firstSentence": 2730.1,
+      "memory": null,
+      "fullReply": null,
+      "speechStart": null,
+      "audioData": null,
+      "firstAudio": null,
+      "textToAudio": null,
+      "early": false,
+      "audioRoute": null,
+      "status": "no reply",
+      "requests": 0,
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ms": 1917.03,
+          "first": 1824.73,
+          "status": 503
+        }
+      ]
+    },
+    {
+      "id": "en3",
+      "language": "en",
+      "mic": true,
+      "activation": 2.1,
+      "vad": 769.4,
+      "recognition": null,
+      "firstToken": null,
+      "firstText": null,
+      "firstSentence": null,
+      "memory": null,
+      "fullReply": null,
+      "speechStart": null,
+      "audioData": null,
+      "firstAudio": null,
+      "textToAudio": null,
+      "early": false,
+      "audioRoute": null,
+      "status": "no reply",
+      "requests": 0,
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ms": 1746.9,
+          "first": null,
+          "status": 503
+        }
+      ]
+    },
+    {
+      "id": "bn4",
+      "language": "bn",
+      "mic": false,
+      "activation": null,
+      "vad": null,
+      "recognition": null,
+      "firstToken": 973.84,
+      "firstText": 1274,
+      "firstSentence": 1274.1,
+      "memory": 1.53,
+      "fullReply": 1487.1,
+      "speechStart": 1490.4,
+      "audioData": 2275.5,
+      "firstAudio": 2485.2,
+      "textToAudio": 1211.2,
+      "early": false,
+      "audioRoute": "gemini-3.8-flash-lite-tts",
+      "status": "started",
+      "requests": 1,
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ms": 1326.5,
+          "first": 973.84,
+          "status": 200
+        },
+        {
+          "model": "gemini-3.8-flash-lite-tts",
+          "ms": 1153.43,
+          "first": 750.14,
+          "status": 200
+        }
+      ]
+    },
+    {
+      "id": "hi4",
+      "language": "hi",
+      "mic": false,
+      "activation": null,
+      "vad": null,
+      "recognition": null,
+      "firstToken": null,
+      "firstText": null,
+      "firstSentence": null,
+      "memory": null,
+      "fullReply": null,
+      "speechStart": null,
+      "audioData": null,
+      "firstAudio": null,
+      "textToAudio": null,
+      "early": false,
+      "audioRoute": null,
+      "status": "no reply",
+      "requests": 0,
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ms": 934.76,
+          "first": null,
+          "status": 503
+        }
+      ]
+    },
+    {
+      "id": "en4",
+      "language": "en",
+      "mic": false,
+      "activation": null,
+      "vad": null,
+      "recognition": null,
+      "firstToken": null,
+      "firstText": null,
+      "firstSentence": null,
+      "memory": null,
+      "fullReply": null,
+      "speechStart": null,
+      "audioData": null,
+      "firstAudio": null,
+      "textToAudio": null,
+      "early": false,
+      "audioRoute": null,
+      "status": "no reply",
+      "requests": 0,
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ms": 1258.85,
+          "first": null,
+          "status": 503
+        }
+      ]
+    },
+    {
+      "id": "bn5",
+      "language": "bn",
+      "mic": false,
+      "activation": null,
+      "vad": null,
+      "recognition": null,
+      "firstToken": 3445.2,
+      "firstText": 3625.9,
+      "firstSentence": 3625.9,
+      "memory": 1.35,
+      "fullReply": 3783.2,
+      "speechStart": 3811.3,
+      "audioData": 6021.5,
+      "firstAudio": 6282.6,
+      "textToAudio": 2656.7,
+      "early": false,
+      "audioRoute": "gemini-3.8-flash-tts",
+      "status": "started",
+      "requests": 1,
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ms": 3671.34,
+          "first": 3445.2,
+          "status": 200
+        },
+        {
+          "model": "gemini-3.8-flash-tts",
+          "ms": 2643.83,
+          "first": 1988.24,
+          "status": 200
+        }
+      ]
+    },
+    {
+      "id": "hi5",
+      "language": "hi",
+      "mic": false,
+      "activation": null,
+      "vad": null,
+      "recognition": null,
+      "firstToken": null,
+      "firstText": null,
+      "firstSentence": null,
+      "memory": null,
+      "fullReply": null,
+      "speechStart": null,
+      "audioData": null,
+      "firstAudio": null,
+      "textToAudio": null,
+      "early": false,
+      "audioRoute": null,
+      "status": "no reply",
+      "requests": 0,
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ms": 703.92,
+          "first": null,
+          "status": 503
+        }
+      ]
+    },
+    {
+      "id": "en5",
+      "language": "en",
+      "mic": false,
+      "activation": null,
+      "vad": null,
+      "recognition": null,
+      "firstToken": 1083.55,
+      "firstText": 1150.8,
+      "firstSentence": 1150.8,
+      "memory": 1.59,
+      "fullReply": 1294.6,
+      "speechStart": 1298.8,
+      "audioData": 2385.3,
+      "firstAudio": 2444.7,
+      "textToAudio": 1293.9,
+      "early": false,
+      "audioRoute": "gemini-3.8-flash-tts",
+      "status": "started",
+      "requests": 1,
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ms": 1222.59,
+          "first": 1083.55,
+          "status": 200
+        },
+        {
+          "model": "gemini-3.8-flash-tts",
+          "ms": 1497.44,
+          "first": 1044.08,
+          "status": 200
+        }
+      ]
+    },
+    {
+      "id": "bn6",
+      "language": "bn",
+      "mic": false,
+      "activation": null,
+      "vad": null,
+      "recognition": null,
+      "firstToken": 996.98,
+      "firstText": 1085.1,
+      "firstSentence": 1209,
+      "memory": 1.54,
+      "fullReply": 1388.1,
+      "speechStart": 1406,
+      "audioData": 3172.3,
+      "firstAudio": 3288.2,
+      "textToAudio": 2203.1,
+      "early": false,
+      "audioRoute": "gemini-3.8-flash-lite-tts",
+      "status": "started",
+      "requests": 1,
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ms": 1278.63,
+          "first": 996.98,
+          "status": 200
+        },
+        {
+          "model": "gemini-3.8-flash-tts",
+          "ms": 318.15,
+          "first": null,
+          "status": 429
+        },
+        {
+          "model": "gemini-3.8-flash-lite-tts",
+          "ms": 1732.03,
+          "first": 1153.37,
+          "status": 200
+        }
+      ]
+    },
+    {
+      "id": "hi6",
+      "language": "hi",
+      "mic": false,
+      "activation": null,
+      "vad": null,
+      "recognition": null,
+      "firstToken": 1327.94,
+      "firstText": 1710.2,
+      "firstSentence": 1710.3,
+      "memory": 1.08,
+      "fullReply": 1997.6,
+      "speechStart": 2029.3,
+      "audioData": 3067.2,
+      "firstAudio": 3135.2,
+      "textToAudio": 1425.0,
+      "early": false,
+      "audioRoute": "gemini-3.8-flash-lite-tts",
+      "status": "started",
+      "requests": 1,
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ms": 1607.54,
+          "first": 1327.94,
+          "status": 200
+        },
+        {
+          "model": "gemini-3.8-flash-lite-tts",
+          "ms": 1401.45,
+          "first": 927.18,
+          "status": 200
+        }
+      ]
+    },
+    {
+      "id": "en6",
+      "language": "en",
+      "mic": false,
+      "activation": null,
+      "vad": null,
+      "recognition": null,
+      "firstToken": 2762.13,
+      "firstText": 2916.6,
+      "firstSentence": 2916.6,
+      "memory": 1.86,
+      "fullReply": 3088.4,
+      "speechStart": 3098.3,
+      "audioData": 3871.3,
+      "firstAudio": 3935.9,
+      "textToAudio": 1019.3,
+      "early": false,
+      "audioRoute": "gemini-3.8-flash-lite-tts",
+      "status": "started",
+      "requests": 1,
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ms": 2975.95,
+          "first": 2762.13,
+          "status": 200
+        },
+        {
+          "model": "gemini-3.8-flash-lite-tts",
+          "ms": 1167.56,
+          "first": 728.39,
+          "status": 200
+        }
+      ]
+    },
+    {
+      "id": "bn7",
+      "language": "bn",
+      "mic": false,
+      "activation": null,
+      "vad": null,
+      "recognition": null,
+      "firstToken": 892.85,
+      "firstText": 994.5,
+      "firstSentence": 994.5,
+      "memory": 0.75,
+      "fullReply": 1211.6,
+      "speechStart": 1217,
+      "audioData": 2130.2,
+      "firstAudio": 2202.7,
+      "textToAudio": 1208.2,
+      "early": false,
+      "audioRoute": "gemini-3.8-flash-lite-tts",
+      "status": "started",
+      "requests": 1,
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ms": 1101.1,
+          "first": 892.85,
+          "status": 200
+        },
+        {
+          "model": "gemini-3.8-flash-lite-tts",
+          "ms": 1274.96,
+          "first": 878.38,
+          "status": 200
+        }
+      ]
+    },
+    {
+      "id": "hi7",
+      "language": "hi",
+      "mic": false,
+      "activation": null,
+      "vad": null,
+      "recognition": null,
+      "firstToken": 2049.67,
+      "firstText": 2131.4,
+      "firstSentence": 2132,
+      "memory": 1.71,
+      "fullReply": 2342,
+      "speechStart": 2345.2,
+      "audioData": 4277.8,
+      "firstAudio": 4649.6,
+      "textToAudio": 2518.2,
+      "early": false,
+      "audioRoute": "gemini-3.1-flash-tts-preview",
+      "status": "started",
+      "requests": 1,
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ms": 2212.51,
+          "first": 2049.67,
+          "status": 200
+        },
+        {
+          "model": "gemini-3.8-flash-lite-tts",
+          "ms": 409.14,
+          "first": null,
+          "status": 429
+        },
+        {
+          "model": "gemini-3.1-flash-tts-preview",
+          "ms": 1949.99,
+          "first": 1178.14,
+          "status": 200
+        }
+      ]
+    },
+    {
+      "id": "en7",
+      "language": "en",
+      "mic": false,
+      "activation": null,
+      "vad": null,
+      "recognition": null,
+      "firstToken": null,
+      "firstText": null,
+      "firstSentence": null,
+      "memory": null,
+      "fullReply": null,
+      "speechStart": null,
+      "audioData": null,
+      "firstAudio": null,
+      "textToAudio": null,
+      "early": false,
+      "audioRoute": null,
+      "status": "no reply",
+      "requests": 0,
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ms": 2359.25,
+          "first": null,
+          "status": 503
+        }
+      ]
+    },
+    {
+      "id": "bn8",
+      "language": "bn",
+      "mic": true,
+      "activation": 1.6,
+      "vad": 755.4,
+      "recognition": 2703.8,
+      "firstToken": 1796.16,
+      "firstText": 2703.8,
+      "firstSentence": 2703.9,
+      "memory": 2.1,
+      "fullReply": 2872.0,
+      "speechStart": 2876.8,
+      "audioData": 3901.6,
+      "firstAudio": 4243.1,
+      "textToAudio": 1539.3,
+      "early": false,
+      "audioRoute": "gemini-3.1-flash-tts-preview",
+      "status": "started",
+      "requests": 1,
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ms": 2012.88,
+          "first": 1796.16,
+          "status": 200
+        },
+        {
+          "model": "gemini-3.1-flash-tts-preview",
+          "ms": 1656.87,
+          "first": 978.05,
+          "status": 200
+        }
+      ]
+    },
+    {
+      "id": "hi8",
+      "language": "hi",
+      "mic": true,
+      "activation": 3,
+      "vad": 765.7,
+      "recognition": null,
+      "firstToken": null,
+      "firstText": null,
+      "firstSentence": null,
+      "memory": null,
+      "fullReply": null,
+      "speechStart": null,
+      "audioData": null,
+      "firstAudio": null,
+      "textToAudio": null,
+      "early": false,
+      "audioRoute": null,
+      "status": "no reply",
+      "requests": 0,
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ms": 2719.13,
+          "first": null,
+          "status": 503
+        }
+      ]
+    },
+    {
+      "id": "en8",
+      "language": "en",
+      "mic": true,
+      "activation": 2.5,
+      "vad": 771,
+      "recognition": 3802,
+      "firstToken": 2853.64,
+      "firstText": null,
+      "firstSentence": 3802.2,
+      "memory": null,
+      "fullReply": null,
+      "speechStart": null,
+      "audioData": null,
+      "firstAudio": null,
+      "textToAudio": null,
+      "early": false,
+      "audioRoute": null,
+      "status": "no reply",
+      "requests": 0,
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ms": 2912.03,
+          "first": 2853.64,
+          "status": 503
+        }
+      ]
+    },
+    {
+      "id": "bn9",
+      "language": "bn",
+      "mic": false,
+      "activation": null,
+      "vad": null,
+      "recognition": null,
+      "firstToken": 1037.35,
+      "firstText": 1275.6,
+      "firstSentence": 1275.7,
+      "memory": 4.05,
+      "fullReply": 1415,
+      "speechStart": 1438.7,
+      "audioData": 3265.9,
+      "firstAudio": 3605.7,
+      "textToAudio": 2330.1,
+      "early": false,
+      "audioRoute": "gemini-3.1-flash-tts-preview",
+      "status": "started",
+      "requests": 1,
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ms": 1295.97,
+          "first": 1037.35,
+          "status": 200
+        },
+        {
+          "model": "gemini-3.8-flash-tts",
+          "ms": 325.18,
+          "first": null,
+          "status": 429
+        },
+        {
+          "model": "gemini-3.1-flash-tts-preview",
+          "ms": 1781.67,
+          "first": 1018.52,
+          "status": 200
+        }
+      ]
+    },
+    {
+      "id": "hi9",
+      "language": "hi",
+      "mic": false,
+      "activation": null,
+      "vad": null,
+      "recognition": null,
+      "firstToken": 1578.64,
+      "firstText": 1937.1,
+      "firstSentence": 1937.1,
+      "memory": 1.84,
+      "fullReply": 2073.8,
+      "speechStart": 2077.4,
+      "audioData": 3040.6,
+      "firstAudio": 3368,
+      "textToAudio": 1430.9,
+      "early": false,
+      "audioRoute": "gemini-3.1-flash-tts-preview",
+      "status": "started",
+      "requests": 1,
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ms": 1800.32,
+          "first": 1578.64,
+          "status": 200
+        },
+        {
+          "model": "gemini-3.1-flash-tts-preview",
+          "ms": 1597.83,
+          "first": 929.02,
+          "status": 200
+        }
+      ]
+    },
+    {
+      "id": "en9",
+      "language": "en",
+      "mic": false,
+      "activation": null,
+      "vad": null,
+      "recognition": null,
+      "firstToken": 921.49,
+      "firstText": 1040.8,
+      "firstSentence": 1040.8,
+      "memory": 2.56,
+      "fullReply": 1222.2,
+      "speechStart": 1226.3,
+      "audioData": 2260.6,
+      "firstAudio": 2584.9,
+      "textToAudio": 1544.1,
+      "early": false,
+      "audioRoute": "gemini-3.1-flash-tts-preview",
+      "status": "started",
+      "requests": 1,
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ms": 1108.24,
+          "first": 921.49,
+          "status": 200
+        },
+        {
+          "model": "gemini-3.1-flash-tts-preview",
+          "ms": 1716.69,
+          "first": 981.3,
+          "status": 200
+        }
+      ]
+    }
+  ],
+  "after": [
+    {
+      "id": "bn0",
+      "language": "bn",
+      "mic": false,
+      "activation": null,
+      "vad": null,
+      "recognition": null,
+      "firstToken": 3537.36,
+      "firstText": 4077.9,
+      "firstSentence": 4078.1,
+      "memory": 1.31,
+      "fullReply": 4190,
+      "speechStart": 4073.6,
+      "audioData": 5087.5,
+      "firstAudio": 5137.8,
+      "textToAudio": 1059.9,
+      "early": true,
+      "audioRoute": "gemini-3.8-flash-lite-tts",
+      "status": "started",
+      "requests": 2,
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ms": 3656.67,
+          "first": 3537.36,
+          "status": 200
+        },
+        {
+          "model": "gemini-3.8-flash-tts",
+          "ms": 307.15,
+          "first": null,
+          "status": 429
+        },
+        {
+          "model": "gemini-3.8-flash-lite-tts",
+          "ms": 919.74,
+          "first": 645.08,
+          "status": 200
+        },
+        {
+          "model": "gemini-3.8-flash-tts",
+          "ms": 344.86,
+          "first": null,
+          "status": 429
+        },
+        {
+          "model": "gemini-3.8-flash-lite-tts",
+          "ms": 947.7,
+          "first": 659.13,
+          "status": 200
+        }
+      ]
+    },
+    {
+      "id": "hi0",
+      "language": "hi",
+      "mic": false,
+      "activation": null,
+      "vad": null,
+      "recognition": null,
+      "firstToken": 2935.35,
+      "firstText": 4837.6,
+      "firstSentence": 4841.5,
+      "memory": 1.4,
+      "fullReply": 4926.7,
+      "speechStart": 4838.7,
+      "audioData": 5478.4,
+      "firstAudio": 5568.3,
+      "textToAudio": 730.7,
+      "early": true,
+      "audioRoute": "gemini-3.8-flash-lite-tts",
+      "status": "started",
+      "requests": 2,
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ms": 2937.56,
+          "first": 2935.35,
+          "status": 503
+        },
+        {
+          "model": "gemini-3.1-flash-lite",
+          "ms": 1870.21,
+          "first": 1839.42,
+          "status": 200
+        },
+        {
+          "model": "gemini-3.8-flash-lite-tts",
+          "ms": 905.92,
+          "first": 570.9,
+          "status": 200
+        },
+        {
+          "model": "gemini-3.8-flash-lite-tts",
+          "ms": 335.26,
+          "first": null,
+          "status": 429
+        },
+        {
+          "model": "gemini-3.1-flash-tts-preview",
+          "ms": 830.74,
+          "first": 795.1,
+          "status": 200
+        }
+      ]
+    },
+    {
+      "id": "en0",
+      "language": "en",
+      "mic": false,
+      "activation": null,
+      "vad": null,
+      "recognition": null,
+      "firstToken": 1445.22,
+      "firstText": 1585.5,
+      "firstSentence": 1585.7,
+      "memory": 2.5,
+      "fullReply": 1729.7,
+      "speechStart": 1583.2,
+      "audioData": 3097.3,
+      "firstAudio": 3468,
+      "textToAudio": 1882.5,
+      "early": true,
+      "audioRoute": "gemini-3.1-flash-tts-preview",
+      "status": "started",
+      "requests": 2,
+      "calls": [
+        {
+          "model": "gemini-3.1-flash-lite",
+          "ms": 1636.38,
+          "first": 1445.22,
+          "status": 200
+        },
+        {
+          "model": "gemini-3.1-flash-tts-preview",
+          "ms": 2188.8,
+          "first": 1448.84,
+          "status": 200
+        },
+        {
+          "model": "gemini-3.1-flash-tts-preview",
+          "ms": 2127.03,
+          "first": 1514.32,
+          "status": 200
+        }
+      ]
+    },
+    {
+      "id": "bn1",
+      "language": "bn",
+      "mic": false,
+      "activation": null,
+      "vad": null,
+      "recognition": null,
+      "firstToken": 4370.9,
+      "firstText": 4497.8,
+      "firstSentence": 4497.8,
+      "memory": 1.7,
+      "fullReply": 4691.2,
+      "speechStart": 4496.4,
+      "audioData": 5858.1,
+      "firstAudio": 6190.1,
+      "textToAudio": 1692.3,
+      "early": true,
+      "audioRoute": "gemini-3.1-flash-tts-preview",
+      "status": "started",
+      "requests": 2,
+      "calls": [
+        {
+          "model": "gemini-3.1-flash-lite",
+          "ms": 4638.47,
+          "first": 4370.9,
+          "status": 200
+        },
+        {
+          "model": "gemini-3.1-flash-tts-preview",
+          "ms": 1871.04,
+          "first": 1298.52,
+          "status": 200
+        },
+        {
+          "model": "gemini-3.1-flash-tts-preview",
+          "ms": 2010.07,
+          "first": 964.76,
+          "status": 200
+        }
+      ]
+    },
+    {
+      "id": "hi1",
+      "language": "hi",
+      "mic": false,
+      "activation": null,
+      "vad": null,
+      "recognition": null,
+      "firstToken": 11175.79,
+      "firstText": 11332.7,
+      "firstSentence": 11332.7,
+      "memory": 1.39,
+      "fullReply": 11603,
+      "speechStart": 11330.3,
+      "audioData": null,
+      "firstAudio": null,
+      "textToAudio": null,
+      "early": true,
+      "audioRoute": "gemini-2.5-flash-preview-tts",
+      "status": "no audio",
+      "requests": 2,
+      "calls": [
+        {
+          "model": "gemini-3.1-flash-lite",
+          "ms": 11496.74,
+          "first": 11175.79,
+          "status": 200
+        },
+        {
+          "model": "gemini-3.1-flash-tts-preview",
+          "ms": 352.17,
+          "first": null,
+          "status": 429
+        },
+        {
+          "model": "gemini-2.5-flash-preview-tts",
+          "ms": 650.4,
+          "first": null,
+          "status": 400
+        },
+        {
+          "model": "gemini-3.1-flash-tts-preview",
+          "ms": 290.5,
+          "first": null,
+          "status": 429
+        },
+        {
+          "model": "gemini-2.5-flash-preview-tts",
+          "ms": 8109.62,
+          "first": 8106.97,
+          "status": 200
+        }
+      ]
+    },
+    {
+      "id": "en1",
+      "language": "en",
+      "mic": false,
+      "activation": null,
+      "vad": null,
+      "recognition": null,
+      "firstToken": 899.55,
+      "firstText": 971.3,
+      "firstSentence": 971.3,
+      "memory": 1.04,
+      "fullReply": 1140.6,
+      "speechStart": 969.5,
+      "audioData": null,
+      "firstAudio": null,
+      "textToAudio": null,
+      "early": true,
+      "audioRoute": null,
+      "status": "no audio",
+      "requests": 2,
+      "calls": [
+        {
+          "model": "gemini-3.1-flash-lite",
+          "ms": 1064.3,
+          "first": 899.55,
+          "status": 200
+        },
+        {
+          "model": "gemini-2.5-flash-preview-tts",
+          "ms": 25153.05,
+          "first": null,
+          "status": 0
+        },
+        {
+          "model": "gemini-2.5-flash-preview-tts",
+          "ms": 25166.28,
+          "first": null,
+          "status": 0
+        }
+      ]
+    },
+    {
+      "id": "bn2",
+      "language": "bn",
+      "mic": false,
+      "activation": null,
+      "vad": null,
+      "recognition": null,
+      "firstToken": 1074.38,
+      "firstText": 1211.8,
+      "firstSentence": 1211.8,
+      "memory": 0.87,
+      "fullReply": 1421.4,
+      "speechStart": 1208.6,
+      "audioData": null,
+      "firstAudio": null,
+      "textToAudio": null,
+      "early": true,
+      "audioRoute": "gemini-2.5-flash-preview-tts",
+      "status": "no audio",
+      "requests": 2,
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ms": 1275.63,
+          "first": 1074.38,
+          "status": 200
+        },
+        {
+          "model": "gemini-3.8-flash-tts",
+          "ms": 167.53,
+          "first": null,
+          "status": 429
+        },
+        {
+          "model": "gemini-3.8-flash-lite-tts",
+          "ms": 207.59,
+          "first": null,
+          "status": 429
+        },
+        {
+          "model": "gemini-2.5-flash-preview-tts",
+          "ms": 476.4,
+          "first": null,
+          "status": 429
+        },
+        {
+          "model": "gemini-3.8-flash-tts",
+          "ms": 327.06,
+          "first": null,
+          "status": 429
+        },
+        {
+          "model": "gemini-3.8-flash-lite-tts",
+          "ms": 150.14,
+          "first": null,
+          "status": 429
+        },
+        {
+          "model": "gemini-2.5-flash-preview-tts",
+          "ms": 20916.41,
+          "first": 20915.19,
+          "status": 200
+        }
+      ]
+    },
+    {
+      "id": "hi2",
+      "language": "hi",
+      "mic": false,
+      "activation": null,
+      "vad": null,
+      "recognition": null,
+      "firstToken": 865.6,
+      "firstText": 2125.7,
+      "firstSentence": 2125.8,
+      "memory": 2.11,
+      "fullReply": 2335.7,
+      "speechStart": 2190.9,
+      "audioData": null,
+      "firstAudio": null,
+      "textToAudio": null,
+      "early": true,
+      "audioRoute": null,
+      "status": "no audio",
+      "requests": 2,
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ms": 904.39,
+          "first": 865.6,
+          "status": 503
+        },
+        {
+          "model": "gemini-3.1-flash-lite",
+          "ms": 1355.2,
+          "first": 1094.09,
+          "status": 200
+        }
+      ]
+    },
+    {
+      "id": "en2",
+      "language": "en",
+      "mic": false,
+      "activation": null,
+      "vad": null,
+      "recognition": null,
+      "firstToken": 1068.48,
+      "firstText": 1144.1,
+      "firstSentence": 1144.1,
+      "memory": 2.66,
+      "fullReply": 1335.2,
+      "speechStart": 1142.9,
+      "audioData": 2603.3,
+      "firstAudio": 4007.7,
+      "textToAudio": 2863.6,
+      "early": true,
+      "audioRoute": "gemini-3.1-flash-tts-preview",
+      "status": "started",
+      "requests": 2,
+      "calls": [
+        {
+          "model": "gemini-3.1-flash-lite",
+          "ms": 1250.08,
+          "first": 1068.48,
+          "status": 200
+        },
+        {
+          "model": "gemini-3.1-flash-tts-preview",
+          "ms": 2286.56,
+          "first": 1427.83,
+          "status": 200
+        },
+        {
+          "model": "gemini-3.1-flash-tts-preview",
+          "ms": 3116.1,
+          "first": 1397.95,
+          "status": 200
+        }
+      ]
+    },
+    {
+      "id": "bn3",
+      "language": "bn",
+      "mic": true,
+      "activation": 6,
+      "vad": 548.4,
+      "recognition": 3699.5,
+      "firstToken": 3033.9,
+      "firstText": 3699.8,
+      "firstSentence": 3770.5,
+      "memory": 1.58,
+      "fullReply": 3871.6,
+      "speechStart": 3765.3,
+      "audioData": null,
+      "firstAudio": null,
+      "textToAudio": null,
+      "early": true,
+      "audioRoute": "gemini-3.1-flash-tts-preview",
+      "status": "no audio",
+      "requests": 2,
+      "calls": [
+        {
+          "model": "gemini-3.1-flash-lite",
+          "ms": 3208.54,
+          "first": 3033.9,
+          "status": 200
+        },
+        {
+          "model": "gemini-3.1-flash-tts-preview",
+          "ms": 166.77,
+          "first": null,
+          "status": 429
+        },
+        {
+          "model": "gemini-3.1-flash-tts-preview",
+          "ms": 1147.03,
+          "first": 1139.21,
+          "status": 200
+        }
+      ]
+    },
+    {
+      "id": "hi3",
+      "language": "hi",
+      "mic": true,
+      "activation": 2.3,
+      "vad": 558.2,
+      "recognition": 2614.9,
+      "firstToken": 1890.24,
+      "firstText": 2670.2,
+      "firstSentence": 2670.2,
+      "memory": 1.3,
+      "fullReply": 2910.3,
+      "speechStart": 2655.4,
+      "audioData": null,
+      "firstAudio": null,
+      "textToAudio": null,
+      "early": true,
+      "audioRoute": null,
+      "status": "no audio",
+      "requests": 2,
+      "calls": [
+        {
+          "model": "gemini-3.1-flash-lite",
+          "ms": 2268.74,
+          "first": 1890.24,
+          "status": 200
+        }
+      ]
+    },
+    {
+      "id": "en3",
+      "language": "en",
+      "mic": true,
+      "activation": 2.9,
+      "vad": 542.9,
+      "recognition": 2244.0,
+      "firstToken": 1572.23,
+      "firstText": 2244.1,
+      "firstSentence": 2244.2,
+      "memory": 1.47,
+      "fullReply": 2362.6,
+      "speechStart": 2242.2,
+      "audioData": null,
+      "firstAudio": 2931.9,
+      "textToAudio": 687.8,
+      "early": true,
+      "audioRoute": "en-US",
+      "status": "started",
+      "requests": 2,
+      "calls": [
+        {
+          "model": "gemini-3.1-flash-lite",
+          "ms": 1664.91,
+          "first": 1572.23,
+          "status": 200
+        }
+      ]
+    },
+    {
+      "id": "bn4",
+      "language": "bn",
+      "mic": false,
+      "activation": null,
+      "vad": null,
+      "recognition": null,
+      "firstToken": 2068.18,
+      "firstText": 2217.2,
+      "firstSentence": 2217.2,
+      "memory": 1.24,
+      "fullReply": 2762.8,
+      "speechStart": 2363.1,
+      "audioData": null,
+      "firstAudio": null,
+      "textToAudio": null,
+      "early": true,
+      "audioRoute": null,
+      "status": "no audio",
+      "requests": 2,
+      "calls": [
+        {
+          "model": "gemini-3.1-flash-lite",
+          "ms": 2412.47,
+          "first": 2068.18,
+          "status": 200
+        }
+      ]
+    },
+    {
+      "id": "hi4",
+      "language": "hi",
+      "mic": false,
+      "activation": null,
+      "vad": null,
+      "recognition": null,
+      "firstToken": 864.04,
+      "firstText": 1040.9,
+      "firstSentence": 1040.9,
+      "memory": 0.81,
+      "fullReply": 1339.1,
+      "speechStart": 1171.3,
+      "audioData": 7828.2,
+      "firstAudio": 8005,
+      "textToAudio": 6964.1,
+      "early": true,
+      "audioRoute": "gemini-2.5-flash-preview-tts",
+      "status": "started",
+      "requests": 2,
+      "calls": [
+        {
+          "model": "gemini-3.1-flash-lite",
+          "ms": 1246.75,
+          "first": 864.04,
+          "status": 200
+        },
+        {
+          "model": "gemini-3.8-flash-tts",
+          "ms": 390.87,
+          "first": null,
+          "status": 429
+        },
+        {
+          "model": "gemini-3.8-flash-lite-tts",
+          "ms": 297.22,
+          "first": null,
+          "status": 429
+        },
+        {
+          "model": "gemini-2.5-flash-preview-tts",
+          "ms": 5908.4,
+          "first": 5900.56,
+          "status": 200
+        },
+        {
+          "model": "gemini-3.8-flash-tts",
+          "ms": 279.49,
+          "first": null,
+          "status": 429
+        },
+        {
+          "model": "gemini-3.8-flash-lite-tts",
+          "ms": 151.12,
+          "first": null,
+          "status": 429
+        },
+        {
+          "model": "gemini-2.5-flash-preview-tts",
+          "ms": 13155.84,
+          "first": 13147.41,
+          "status": 200
+        }
+      ]
+    },
+    {
+      "id": "en4",
+      "language": "en",
+      "mic": false,
+      "activation": null,
+      "vad": null,
+      "recognition": null,
+      "firstToken": 646.87,
+      "firstText": 772.8,
+      "firstSentence": 772.8,
+      "memory": 0.77,
+      "fullReply": 1049.1,
+      "speechStart": 771,
+      "audioData": 14438.3,
+      "firstAudio": 14730.5,
+      "textToAudio": 13957.7,
+      "early": true,
+      "audioRoute": "gemini-2.5-flash-preview-tts",
+      "status": "started",
+      "requests": 2,
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ms": 969.2,
+          "first": 646.87,
+          "status": 200
+        },
+        {
+          "model": "gemini-2.5-flash-preview-tts",
+          "ms": 13035.48,
+          "first": 13025.94,
+          "status": 200
+        },
+        {
+          "model": "gemini-2.5-flash-preview-tts",
+          "ms": 13641.93,
+          "first": 13638.57,
+          "status": 200
+        }
+      ]
+    },
+    {
+      "id": "bn5",
+      "language": "bn",
+      "mic": false,
+      "activation": null,
+      "vad": null,
+      "recognition": null,
+      "firstToken": 1431.1,
+      "firstText": 1553.4,
+      "firstSentence": 1553.4,
+      "memory": 1.33,
+      "fullReply": 1625.1,
+      "speechStart": 1549.6,
+      "audioData": null,
+      "firstAudio": null,
+      "textToAudio": null,
+      "early": true,
+      "audioRoute": "gemini-2.5-flash-preview-tts",
+      "status": "no audio",
+      "requests": 2,
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ms": 1544.6,
+          "first": 1431.1,
+          "status": 200
+        },
+        {
+          "model": "gemini-2.5-flash-preview-tts",
+          "ms": 358.16,
+          "first": null,
+          "status": 429
+        },
+        {
+          "model": "gemini-2.5-flash-preview-tts",
+          "ms": 3670.02,
+          "first": 3668.68,
+          "status": 200
+        }
+      ]
+    },
+    {
+      "id": "hi5",
+      "language": "hi",
+      "mic": false,
+      "activation": null,
+      "vad": null,
+      "recognition": null,
+      "firstToken": 861.81,
+      "firstText": 994.1,
+      "firstSentence": 994.1,
+      "memory": 2.96,
+      "fullReply": 1134.2,
+      "speechStart": 1060.5,
+      "audioData": null,
+      "firstAudio": null,
+      "textToAudio": null,
+      "early": true,
+      "audioRoute": null,
+      "status": "no audio",
+      "requests": 1,
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ms": 1044.19,
+          "first": 861.81,
+          "status": 200
+        }
+      ]
+    },
+    {
+      "id": "en5",
+      "language": "en",
+      "mic": false,
+      "activation": null,
+      "vad": null,
+      "recognition": null,
+      "firstToken": 1176.97,
+      "firstText": 1254.5,
+      "firstSentence": 1254.6,
+      "memory": 1.6,
+      "fullReply": 1365.8,
+      "speechStart": 1252.1,
+      "audioData": null,
+      "firstAudio": 1644,
+      "textToAudio": 389.5,
+      "early": true,
+      "audioRoute": "en-US",
+      "status": "started",
+      "requests": 2,
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ms": 1288.29,
+          "first": 1176.97,
+          "status": 200
+        },
+        {
+          "model": "gemini-3.1-flash-tts-preview",
+          "ms": 258.69,
+          "first": null,
+          "status": 429
+        },
+        {
+          "model": "gemini-3.1-flash-tts-preview",
+          "ms": 285.75,
+          "first": null,
+          "status": 429
+        }
+      ]
+    },
+    {
+      "id": "bn6",
+      "language": "bn",
+      "mic": false,
+      "activation": null,
+      "vad": null,
+      "recognition": null,
+      "firstToken": 6593.24,
+      "firstText": 6804.2,
+      "firstSentence": 6804.2,
+      "memory": 8.09,
+      "fullReply": 6882.1,
+      "speechStart": 6799.4,
+      "audioData": null,
+      "firstAudio": null,
+      "textToAudio": null,
+      "early": true,
+      "audioRoute": null,
+      "status": "no audio",
+      "requests": 2,
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ms": 6657.16,
+          "first": 6593.24,
+          "status": 200
+        }
+      ]
+    },
+    {
+      "id": "hi6",
+      "language": "hi",
+      "mic": false,
+      "activation": null,
+      "vad": null,
+      "recognition": null,
+      "firstToken": 882.32,
+      "firstText": 1015.3,
+      "firstSentence": 1015.3,
+      "memory": 1.44,
+      "fullReply": 1147.6,
+      "speechStart": 1013.2,
+      "audioData": null,
+      "firstAudio": null,
+      "textToAudio": null,
+      "early": true,
+      "audioRoute": null,
+      "status": "no audio",
+      "requests": 2,
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ms": 1068.01,
+          "first": 882.32,
+          "status": 200
+        }
+      ]
+    },
+    {
+      "id": "en6",
+      "language": "en",
+      "mic": false,
+      "activation": null,
+      "vad": null,
+      "recognition": null,
+      "firstToken": 1329.28,
+      "firstText": 2325.4,
+      "firstSentence": 2340.4,
+      "memory": 2.88,
+      "fullReply": 2433.5,
+      "speechStart": 2336.8,
+      "audioData": null,
+      "firstAudio": 2770.7,
+      "textToAudio": 445.3,
+      "early": true,
+      "audioRoute": "en-US",
+      "status": "started",
+      "requests": 2,
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ms": 918.44,
+          "first": null,
+          "status": 503
+        },
+        {
+          "model": "gemini-3.1-flash-lite",
+          "ms": 1430.82,
+          "first": 1329.28,
+          "status": 200
+        }
+      ]
+    },
+    {
+      "id": "bn7",
+      "language": "bn",
+      "mic": false,
+      "activation": null,
+      "vad": null,
+      "recognition": null,
+      "firstToken": 1909.24,
+      "firstText": 1972.8,
+      "firstSentence": 2091.7,
+      "memory": 1.61,
+      "fullReply": 2299.3,
+      "speechStart": 2169.2,
+      "audioData": null,
+      "firstAudio": null,
+      "textToAudio": null,
+      "early": true,
+      "audioRoute": "gemini-3.8-flash-lite-tts",
+      "status": "no audio",
+      "requests": 2,
+      "calls": [
+        {
+          "model": "gemini-3.1-flash-lite",
+          "ms": 2200.81,
+          "first": 1909.24,
+          "status": 200
+        },
+        {
+          "model": "gemini-3.8-flash-tts",
+          "ms": 380.25,
+          "first": null,
+          "status": 429
+        },
+        {
+          "model": "gemini-3.8-flash-lite-tts",
+          "ms": 282.88,
+          "first": null,
+          "status": 429
+        },
+        {
+          "model": "gemini-3.8-flash-tts",
+          "ms": 281.13,
+          "first": null,
+          "status": 429
+        },
+        {
+          "model": "gemini-3.8-flash-lite-tts",
+          "ms": 674.39,
+          "first": 666.82,
+          "status": 200
+        }
+      ]
+    },
+    {
+      "id": "hi7",
+      "language": "hi",
+      "mic": false,
+      "activation": null,
+      "vad": null,
+      "recognition": null,
+      "firstToken": 780.88,
+      "firstText": 847.8,
+      "firstSentence": 935,
+      "memory": 1.39,
+      "fullReply": 1174.8,
+      "speechStart": 995.8,
+      "audioData": null,
+      "firstAudio": null,
+      "textToAudio": null,
+      "early": true,
+      "audioRoute": null,
+      "status": "no audio",
+      "requests": 2,
+      "calls": [
+        {
+          "model": "gemini-3.1-flash-lite",
+          "ms": 1083.47,
+          "first": 780.88,
+          "status": 200
+        }
+      ]
+    },
+    {
+      "id": "en7",
+      "language": "en",
+      "mic": false,
+      "activation": null,
+      "vad": null,
+      "recognition": null,
+      "firstToken": 1327.67,
+      "firstText": 1459.8,
+      "firstSentence": 1459.8,
+      "memory": 1.53,
+      "fullReply": 1614.9,
+      "speechStart": 1457.6,
+      "audioData": null,
+      "firstAudio": 2094.9,
+      "textToAudio": 635.1,
+      "early": true,
+      "audioRoute": "en-US",
+      "status": "started",
+      "requests": 2,
+      "calls": [
+        {
+          "model": "gemini-3.1-flash-lite",
+          "ms": 1524.71,
+          "first": 1327.67,
+          "status": 200
+        }
+      ]
+    },
+    {
+      "id": "bn8",
+      "language": "bn",
+      "mic": true,
+      "activation": 2.1,
+      "vad": 572.1,
+      "recognition": 3089.7,
+      "firstToken": 2448.44,
+      "firstText": 3171.2,
+      "firstSentence": 3171.2,
+      "memory": 0.72,
+      "fullReply": 3297.8,
+      "speechStart": 3166.3,
+      "audioData": 14462.1,
+      "firstAudio": 14697.0,
+      "textToAudio": 11525.8,
+      "early": true,
+      "audioRoute": "gemini-2.5-flash-preview-tts",
+      "status": "started",
+      "requests": 2,
+      "calls": [
+        {
+          "model": "gemini-3.1-flash-lite",
+          "ms": 2633.46,
+          "first": 2448.44,
+          "status": 200
+        },
+        {
+          "model": "gemini-2.5-flash-preview-tts",
+          "ms": 11254.57,
+          "first": 11245.52,
+          "status": 200
+        },
+        {
+          "model": "gemini-2.5-flash-preview-tts",
+          "ms": 14066.72,
+          "first": 14058.05,
+          "status": 200
+        }
+      ]
+    },
+    {
+      "id": "hi8",
+      "language": "hi",
+      "mic": true,
+      "activation": 1.8,
+      "vad": 548.0,
+      "recognition": 8867.8,
+      "firstToken": 8228.69,
+      "firstText": 8868.0,
+      "firstSentence": 8868.1,
+      "memory": 1.2,
+      "fullReply": 9136.9,
+      "speechStart": 8907.1,
+      "audioData": null,
+      "firstAudio": null,
+      "textToAudio": null,
+      "early": true,
+      "audioRoute": null,
+      "status": "no audio",
+      "requests": 2,
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ms": 8344.9,
+          "first": 8228.69,
+          "status": 200
+        },
+        {
+          "model": "gemini-3.1-flash-tts-preview",
+          "ms": 174.92,
+          "first": null,
+          "status": 429
+        },
+        {
+          "model": "gemini-2.5-flash-preview-tts",
+          "ms": 141.57,
+          "first": null,
+          "status": 429
+        },
+        {
+          "model": "gemini-3.1-flash-tts-preview",
+          "ms": 394.64,
+          "first": null,
+          "status": 429
+        }
+      ]
+    },
+    {
+      "id": "en8",
+      "language": "en",
+      "mic": true,
+      "activation": 3.5,
+      "vad": 507.8,
+      "recognition": 2376.6,
+      "firstToken": 1660.73,
+      "firstText": 2467.1,
+      "firstSentence": 2467.2,
+      "memory": 3.76,
+      "fullReply": 2641.7,
+      "speechStart": 2454.3,
+      "audioData": null,
+      "firstAudio": 2713.1,
+      "textToAudio": 246.0,
+      "early": true,
+      "audioRoute": "en-US",
+      "status": "started",
+      "requests": 2,
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ms": 1903.89,
+          "first": 1660.73,
+          "status": 200
+        }
+      ]
+    },
+    {
+      "id": "bn9",
+      "language": "bn",
+      "mic": false,
+      "activation": null,
+      "vad": null,
+      "recognition": null,
+      "firstToken": 4822.05,
+      "firstText": null,
+      "firstSentence": null,
+      "memory": null,
+      "fullReply": null,
+      "speechStart": null,
+      "audioData": null,
+      "firstAudio": null,
+      "textToAudio": null,
+      "early": false,
+      "audioRoute": null,
+      "status": "no reply",
+      "requests": 0,
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ms": 4934.05,
+          "first": 4822.05,
+          "status": 503
+        }
+      ]
+    },
+    {
+      "id": "hi9",
+      "language": "hi",
+      "mic": false,
+      "activation": null,
+      "vad": null,
+      "recognition": null,
+      "firstToken": 1130.6,
+      "firstText": 1269.6,
+      "firstSentence": 1269.6,
+      "memory": 1.03,
+      "fullReply": 1455.8,
+      "speechStart": 1266.8,
+      "audioData": null,
+      "firstAudio": null,
+      "textToAudio": null,
+      "early": true,
+      "audioRoute": null,
+      "status": "no audio",
+      "requests": 2,
+      "calls": [
+        {
+          "model": "gemini-3.1-flash-lite",
+          "ms": 1392.27,
+          "first": 1130.6,
+          "status": 200
+        },
+        {
+          "model": "gemini-3.8-flash-tts",
+          "ms": 351.33,
+          "first": null,
+          "status": 429
+        },
+        {
+          "model": "gemini-3.8-flash-lite-tts",
+          "ms": 181.39,
+          "first": null,
+          "status": 429
+        },
+        {
+          "model": "gemini-3.8-flash-tts",
+          "ms": 339.83,
+          "first": null,
+          "status": 429
+        },
+        {
+          "model": "gemini-3.8-flash-lite-tts",
+          "ms": 187.99,
+          "first": null,
+          "status": 429
+        }
+      ]
+    },
+    {
+      "id": "en9",
+      "language": "en",
+      "mic": false,
+      "activation": null,
+      "vad": null,
+      "recognition": null,
+      "firstToken": 1446.89,
+      "firstText": 1524.3,
+      "firstSentence": 1524.3,
+      "memory": 0.86,
+      "fullReply": 1560.6,
+      "speechStart": 1521.7,
+      "audioData": null,
+      "firstAudio": 1763.3,
+      "textToAudio": 239.0,
+      "early": true,
+      "audioRoute": "en-US",
+      "status": "started",
+      "requests": 2,
+      "calls": [
+        {
+          "model": "gemini-3.1-flash-lite",
+          "ms": 1472.52,
+          "first": 1446.89,
+          "status": 200
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content"
+  /><title>Little Teddy ♡</title>
+  <link rel="preload" href="/static/audio/welcome.wav" as="fetch" crossorigin="anonymous">
+  <link rel="icon" href="/static/assets/icon.svg" /><link
+    rel="stylesheet"
+    href="/static/css/gift.css?v=4"
+  />
+  <body>
+    <div id="room"></div>
+    <div id="dust"></div>
+    <header>
+      <button id="sound" aria-label="Sound" title="Sound"></button>
+      <div id="brand">Little Teddy<span>♥</span></div>
+      <button id="settings" aria-label="Menu">•••</button>
+    </header>
+    <main>
+      <section id="stage">
+        <div id="shade"></div>
+        <canvas id="bear" aria-label="Little Teddy in a pink hoodie"></canvas>
+        <div id="zzz">z <b>z</b> <strong>Z</strong></div>
+        <div id="present"></div>
+      </section>
+      <section id="card">
+        <div id="gate">
+          <h1>I'm waiting for someone special...</h1>
+          <p id="hint">Only one special person can wake me up.</p>
+          <form id="unlock">
+            <label class="pill"
+              ><span>♡</span
+              ><input
+                id="name"
+                required
+                maxlength="80"
+                autocomplete="off"
+                aria-label="Your name"
+                placeholder="Enter your name..." /></label
+            ><button class="rose">Wake me up <span>♥</span></button>
+          </form>
+        </div>
+        <div id="awake" hidden>
+          <div id="bubble" aria-live="polite"></div>
+          <form id="login" hidden>
+            <input
+              type="password"
+              id="pass"
+              autocomplete="current-password"
+              required
+              placeholder="Private passphrase"
+              aria-label="Private passphrase"
+            /><button class="rose">Come in ♡</button>
+          </form>
+          <div id="chat" hidden>
+            <form id="send">
+              <button id="gift" type="button" aria-label="Surprise"></button
+              ><input
+                id="message"
+                required
+                maxlength="2000"
+                placeholder="Tell me anything..."
+                autocomplete="off"
+                aria-label="Message"
+              /><button
+                type="button"
+                id="mic"
+                aria-label="Tap to talk or hold to record" title="Tap to talk, tap again to finish. Or hold and release."
+              ></button
+              ><button class="rose" aria-label="Send" id="go"></button>
+            </form>
+          </div>
+          <div id="tools">
+            <button id="repeat">↻ Replay</button
+            ><button id="stop">■ Stop</button
+            ><button id="letters" hidden>Our chats</button
+            ><canvas hidden width="90" height="28" id="wave"></canvas>
+          </div>
+        </div>
+        <div id="notice" role="status"></div>
+      </section>
+      <footer>Made with <span>♥</span> by Yasin</footer>
+    </main>
+    <dialog id="menu">
+      <button class="close" aria-label="Close">×</button>
+      <h2>Little things</h2>
+      <div class="row">
+        <button id="theme">Moonlight</button
+        ><button id="full">Fullscreen</button
+        ><button id="intro" hidden>Replay hello</button>
+      </div>
+      <details>
+        <summary>Voice & movement</summary>
+        <label
+          >Speech language<select id="lang">
+            <option value="auto">Auto / device</option>
+            <option value="bn">বাংলা (বাংলাদেশ)</option>
+            <option value="bn-IN">বাংলা (ভারত)</option>
+            <option value="hi">हिन्दी</option>
+            <option value="en">English</option>
+          </select></label
+        >
+        <label>Voice<select id="voices"></select></label
+        ><div class="row">
+          <button id="previewVoice" disabled>Hear sample</button>
+          <button id="keepVoice" disabled>Use this voice</button>
+          <button id="resetVoice">Auto voices</button>
+        </div><small id="voiceHint" role="status">Only choose a voice you like for Teddy. Choices last until refresh.</small><label>Prefer original Leda<input type="checkbox" id="leda" /></label
+        ><label
+          >Volume<input
+            id="volume"
+            type="range"
+            min="0"
+            max="1"
+            step=".05"
+            value=".85"
+        /></label>
+        <label>Gemini mic<input id="cloud" type="checkbox" /></label
+        >Your browser may send speech to its recognition service. Auto uses its language. Pick a language if it mishears you. Gemini mic sends recordings to Google for multilingual recognition. Teddy uses a matching cute voice or asks Gemini to speak within the free quota.
+        <label>Low graphics<input id="low" type="checkbox" /></label>
+      </details>
+      <div id="private" hidden>
+        <details>
+          <summary>Little memories</summary>
+          <label
+            >Remember across chats<input id="remember" type="checkbox"
+          /></label>
+          <p>
+            When on, Teddy can save preferences and special dates you share.
+            Turning it off pauses use and saving.
+          </p>
+          <div id="notes"></div>
+          <button id="clear">Clear memories</button>
+        </details>
+        <button id="logout">Lock my chats</button>
+      </div>
+      <details open>
+        <summary>Privacy</summary>
+        Messages, recent turns and relevant enabled memories go to Google
+        Gemini. Chats are saved on this server.{% if config.DATABASE.startswith('/tmp/') %} On this free host chats and memories can disappear when it sleeps or restarts.{% endif %} Device speech services
+        may process audio or text online. Mic only starts when you press it.
+        Teddy never saves recordings. Anyone with server access could read saved
+        chats. Nothing is forwarded to Yasin.
+      </details>
+    </dialog>
+    <dialog id="history">
+      <button class="close">×</button>
+      <h2>Our chats</h2>
+      <button id="fresh">＋ New chat</button>
+      <div id="rooms"></div>
+      <article id="transcript"></article>
+      <button id="erase">Delete all chats</button>
+    </dialog>
+    <dialog id="gifts">
+      <button class="close">×</button>
+      <h2>A little something</h2>
+      <div id="choices"></div>
+    </dialog>
+    <dialog id="letter">
+      <button class="close" aria-label="Fold letter">×</button>
+      <h2>Dear Sanjida,</h2>
+      <p id="ink"></p>
+      <div class="signature">Yasin ♡</div>
+    </dialog>
+    <script type="module" src="/static/js/main.js?v=voice6"></script>
+  </body>
+</html>

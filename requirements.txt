@@ -1,0 +1,7 @@
+Flask>=3.1,<4
+google-genai>=2.34,<3
+pydantic>=2.10,<3
+python-dotenv
+waitress
+gunicorn; platform_system != "Windows"
+tzdata; platform_system == "Windows"

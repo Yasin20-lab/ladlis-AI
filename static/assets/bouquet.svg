@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180">
+<defs>
+<g id="daisy" stroke="#db7c76" stroke-width=".7">
+<ellipse cy="-13" rx="7.3" ry="12" transform="rotate(0)"/><ellipse cy="-13" rx="7.3" ry="12" transform="rotate(45)"/><ellipse cy="-13" rx="7.3" ry="12" transform="rotate(90)"/><ellipse cy="-13" rx="7.3" ry="12" transform="rotate(135)"/><ellipse cy="-13" rx="7.3" ry="12" transform="rotate(180)"/><ellipse cy="-13" rx="7.3" ry="12" transform="rotate(225)"/><ellipse cy="-13" rx="7.3" ry="12" transform="rotate(270)"/><ellipse cy="-13" rx="7.3" ry="12" transform="rotate(315)"/>
+<circle r="9" fill="#ffbe4a"/><circle r="4" cx="-2" cy="-2" fill="#ffe293" stroke="none"/>
+</g>
+<path id="leaf" d="M0 0Q-17 -36 0 -56Q15 -33 0 0" fill="#69a67c" stroke="#44755e"/>
+</defs>
+<g stroke="#dc997f" stroke-width="2" stroke-linejoin="round">
+<path d="M19 78L48 24L92 45L137 19L166 86L101 152H75Z" fill="#fff4cd"/>
+<path d="M27 70L1 83L85 155L170 76L157 48L92 96Z" fill="#f9ceb0"/>
+<use href="#leaf" transform="translate(50 88) rotate(-75)"/><use href="#leaf" transform="translate(64 98.09765181769475) rotate(-50)"/><use href="#leaf" transform="translate(78 98.91156912190817) rotate(-25)"/><use href="#leaf" transform="translate(92 89.6934400967184) rotate(0)"/><use href="#leaf" transform="translate(106 78.91837005630487) rotate(25)"/><use href="#leaf" transform="translate(120 76.49290870404234) rotate(50)"/><use href="#leaf" transform="translate(134 84.64701402161289) rotate(75)"/>
+<use href="#daisy" x="66" y="40" fill="#ff98a7"/>
+<use href="#daisy" x="104" y="31" fill="#fffbe8"/>
+<use href="#daisy" x="137" y="62" fill="#ffa786"/>
+<use href="#daisy" x="44" y="79" fill="#ffead8"/>
+<use href="#daisy" x="81" y="75" fill="#ff7291"/>
+<use href="#daisy" x="116" y="88" fill="#fff9ef"/>
+<path d="M8 79Q94 104 112 158L78 169Z" fill="#fff5dc"/>
+<path d="M175 84Q87 100 67 155L105 165Z" fill="#ffe6c7"/>
+<path d="M87 134L59 161L72 159L77 176L92 136L109 175L112 159L128 161L98 133C137 143 143 94 93 124C46 92 39 143 87 134Z" fill="#ff7d96" stroke="#d35776"/>
+<rect x="82" y="120" width="19" height="18" rx="6" fill="#ffadc1" stroke="#d35776"/>
+</g></svg>
